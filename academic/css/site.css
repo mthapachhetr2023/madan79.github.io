@@ -277,6 +277,9 @@ h3 { font-size: 1.15rem; margin: 0 0 0.4rem; }
   max-width: 40rem;
 }
 .poem p { margin: 0 0 1rem; }
+.lang-switch { display: flex; flex-wrap: wrap; gap: 0.45rem; margin: 0.8rem 0 1.1rem; }
+.lang-switch [aria-pressed="true"] { background: var(--accent); color: #fff; border-color: var(--accent); }
+.pub-summary { margin: 0.55rem 0 0.2rem; }
 .placeholder-banner {
   background: var(--water-soft);
   border: 1px solid var(--line);

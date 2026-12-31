@@ -52,7 +52,7 @@
       try {
         await navigator.clipboard.writeText(text);
         copyBtn.textContent = "Copied";
-        setTimeout(() => { copyBtn.textContent = "Copy BibTeX"; }, 1500);
+        setTimeout(() => { copyBtn.textContent = "Copy APA"; }, 1500);
       } catch (err) {
         const range = document.createRange();
         range.selectNodeContents(bib);
@@ -66,5 +66,26 @@
 
   if (closeBtn && dialog) {
     closeBtn.addEventListener("click", () => dialog.close());
+  }
+
+  const langButtons = document.querySelectorAll("[data-write-lang]");
+  if (langButtons.length) {
+    const storedLang = localStorage.getItem("writing-lang") || "original";
+    const applyLang = (mode) => {
+      document.querySelectorAll("[data-original]").forEach((el) => {
+        el.hidden = mode === "en";
+      });
+      document.querySelectorAll("[data-translation]").forEach((el) => {
+        el.hidden = mode === "original";
+      });
+      langButtons.forEach((btn) => {
+        btn.setAttribute("aria-pressed", btn.getAttribute("data-write-lang") === mode ? "true" : "false");
+      });
+      localStorage.setItem("writing-lang", mode);
+    };
+    langButtons.forEach((btn) => {
+      btn.addEventListener("click", () => applyLang(btn.getAttribute("data-write-lang") || "original"));
+    });
+    applyLang(storedLang);
   }
 })();
