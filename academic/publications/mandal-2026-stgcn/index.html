@@ -49,14 +49,14 @@
   <main id="content">
     <div class="wrap">
       
-    <p class="kicker">Peer-reviewed journal articles</p>
+    <p class="kicker">Peer-reviewed journal articles and conference proceedings</p>
     <h1>Event-based spatio-temporal graph convolutional networks for rainfall–runoff prediction in HUC12 watersheds</h1>
     <p>Mandal, A. K., <span class="me">Thapa Chhetri, M.</span>, Bloetscher, F., Yong, Y. &amp; Su, H. (2026)</p>
     <p class="muted">Environmental Research Communications, 8(11), 115027</p>
     
     
     <p><a href="https://doi.org/10.1088/2515-7620/aebdec">https://doi.org/10.1088/2515-7620/aebdec</a></p>
-    <section class="section"><h2>What this paper did</h2><p>This paper tests whether a rainfall–runoff graph should follow drainage connections rather than geographic distance. The event-based spatio-temporal graph convolutional network couples graph convolution with a recurrent network and is trained only on storm events in five HUC12 sub-watersheds of the Kissimmee River–Canal C-41A system, using 30-minute records. Across 72 configurations, the drainage graph beat a distance-based graph in 23 of 24 scenarios, and which basins were linked mattered more than the choice among LSTM, GRU, and SimpleRNN. No configuration beat a persistence forecast, so the result compares model design choices rather than claiming forecasting skill. Readers building graph neural networks for canal-regulated basins can use this controlled comparison.</p></section>
+    <section class="section"><h2>What this paper did</h2><p>Graph neural networks for rainfall–runoff modeling usually link sub-watersheds by geographic distance, but canal-regulated basins move water through canals and control structures. Whether a drainage-based graph outperforms a distance-based graph had rarely been tested with other choices held fixed. This study develops an event-based spatio-temporal graph convolutional network that couples graph convolution with a recurrent network trained only on storm events. The comparison uses adjacent sub-watersheds of a canal-regulated Florida system and varies the graph, recurrent network, loss function, and event-extraction rule. The drainage-based graph outperforms the distance-based graph in nearly every scenario, and basin links affect accuracy more than the recurrent network. No configuration outperforms persistence, so the results compare design choices rather than forecasting skill. The comparison guides graph design for canal-regulated rainfall–runoff models.</p></section>
     <div class="pub-actions">
       <button class="cite-btn" type="button" data-cite="Mandal, A. K., Thapa Chhetri, M., Bloetscher, F., Yong, Y., &amp; Su, H. (2026). Event-based spatio-temporal graph convolutional networks for rainfall–runoff prediction in HUC12 watersheds. Environmental Research Communications, 8(11), 115027. https://doi.org/10.1088/2515-7620/aebdec">Cite</button>
       <a class="button secondary" href="/madan79.github.io/academic/publications/">All publications</a>

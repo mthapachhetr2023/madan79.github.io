@@ -1,32 +1,4 @@
 @font-face {
-  font-family: "Noto Sans";
-  src: url("../fonts/NotoSans-Regular.woff2") format("woff2");
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Noto Sans";
-  src: url("../fonts/NotoSans-Bold.woff2") format("woff2");
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Noto Serif";
-  src: url("../fonts/NotoSerif-Regular.woff2") format("woff2");
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Noto Serif";
-  src: url("../fonts/NotoSerif-Bold.woff2") format("woff2");
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
   font-family: "Noto Serif Devanagari";
   src: url("../fonts/NotoSerifDevanagari-Regular.woff2") format("woff2");
   font-weight: 400;
@@ -81,10 +53,11 @@
 }
 
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; font-size: 16px; }
 body {
   margin: 0;
-  font-family: "Noto Sans", "Noto Sans Devanagari", sans-serif;
+  font-family: "Times New Roman", Times, "Liberation Serif", serif;
+  font-size: 16px;
   background: var(--bg);
   color: var(--ink);
   line-height: 1.6;
@@ -127,7 +100,7 @@ a:hover { color: var(--water); }
   min-height: 4rem;
 }
 .brand {
-  font-family: "Noto Serif", serif;
+  font-family: "Times New Roman", Times, "Liberation Serif", serif;
   font-weight: 700;
   color: var(--ink);
   text-decoration: none;
@@ -142,7 +115,7 @@ a:hover { color: var(--water); }
 .nav a {
   color: var(--ink);
   text-decoration: none;
-  font-size: 0.95rem;
+  font-size: 1rem;
 }
 .nav a[aria-current="page"] {
   color: var(--accent);
@@ -177,10 +150,10 @@ a:hover { color: var(--water); }
 .button:hover, .cite-btn:hover, .copy-btn:hover { filter: brightness(1.05); }
 
 main { padding: 2.2rem 0 3.5rem; }
-h1, h2, h3 { font-family: "Noto Serif", "Noto Serif Devanagari", serif; line-height: 1.2; letter-spacing: -0.02em; }
+h1, h2, h3 { font-family: "Times New Roman", Times, "Liberation Serif", "Noto Serif Devanagari", serif; line-height: 1.2; letter-spacing: -0.02em; }
 h1 { font-size: clamp(2rem, 4vw, 3.1rem); margin: 0 0 0.4rem; }
 h2 { font-size: 1.55rem; margin: 0 0 0.8rem; }
-h3 { font-size: 1.15rem; margin: 0 0 0.4rem; }
+h3 { font-size: 1.2rem; margin: 0 0 0.4rem; }
 .lede { font-size: 1.08rem; color: var(--ink); max-width: 42rem; }
 .muted { color: var(--muted); }
 .kicker {
@@ -188,7 +161,7 @@ h3 { font-size: 1.15rem; margin: 0 0 0.4rem; }
   font-weight: 700;
   letter-spacing: 0.04em;
   text-transform: uppercase;
-  font-size: 0.78rem;
+  font-size: 1rem;
   margin: 0 0 0.4rem;
 }
 
@@ -237,8 +210,8 @@ h3 { font-size: 1.15rem; margin: 0 0 0.4rem; }
   margin: 0 0 0.8rem;
 }
 .pub-title {
-  font-family: "Noto Serif", serif;
-  font-size: 1.05rem;
+  font-family: "Times New Roman", Times, "Liberation Serif", serif;
+  font-size: 1.15rem;
   margin: 0.15rem 0;
 }
 .pub-title a { color: var(--ink); text-decoration: none; }
@@ -252,7 +225,7 @@ h3 { font-size: 1.15rem; margin: 0 0 0.4rem; }
   color: var(--accent);
   border-radius: 999px;
   padding: 0.05rem 0.55rem;
-  font-size: 0.8rem;
+  font-size: 1rem;
   font-weight: 700;
 }
 
@@ -313,7 +286,7 @@ dialog::backdrop { background: rgba(20, 16, 12, 0.45); }
   border-radius: 10px;
   padding: 0.8rem;
   overflow: auto;
-  font-size: 0.88rem;
+  font-size: 1rem;
 }
 .dialog-actions { display: flex; gap: 0.5rem; justify-content: flex-end; margin-top: 0.8rem; }
 
@@ -321,7 +294,7 @@ dialog::backdrop { background: rgba(20, 16, 12, 0.45); }
   border-top: 1px solid var(--line);
   padding: 1.4rem 0 2rem;
   color: var(--muted);
-  font-size: 0.92rem;
+  font-size: 1rem;
 }
 
 @media (max-width: 800px) {
